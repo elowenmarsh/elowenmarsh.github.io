@@ -1,0 +1,13 @@
+# Emerging and unsettled fields of knowledge — curated analysis
+
+> 新兴待定学科领域整理分析：追踪边界、方法与制度形态仍在形成中的新知识领域，每卡附证据状态与一手来源。
+
+Updated three times daily. Each card: definition, institutional signal, open question, evidence badge (strong/medium/watch), primary source link. Facts, interpretation and open questions are kept separate.
+
+## Pages
+- [de](https://em.got-a.page/de/)
+- [fr](https://em.got-a.page/fr/)
+- [zh](https://em.got-a.page/zh/)
+- [en](https://em.got-a.page/en/)
+- [ja](https://em.got-a.page/ja/)
+- [es](https://em.got-a.page/es/)
