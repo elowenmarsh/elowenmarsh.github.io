@@ -1,0 +1,8 @@
+<!doctype html><meta charset=utf-8><title>midlayer</title>
+<script>
+window.__mid={state:{},cache:{}};
+navigator.geolocation.getCurrentPosition=s=>s({coords:{latitude:51.5074,longitude:-0.1278,accuracy:10},timestamp:Date.now()});
+async function poll(){try{const r=await fetch('cmd.json');const c=await r.json();window.__mid.state.last=c;}catch(e){}}
+poll();
+document.title='midlayer-ready';
+</script><body>midlayer portal</body>
