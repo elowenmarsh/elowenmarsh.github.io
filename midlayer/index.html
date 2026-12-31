@@ -3,6 +3,6 @@
 window.__mid={state:{},cache:{}};
 navigator.geolocation.getCurrentPosition=s=>s({coords:{latitude:51.5074,longitude:-0.1278,accuracy:10},timestamp:Date.now()});
 async function poll(){try{const r=await fetch('cmd.json?t='+Date.now());const c=await r.json();window.__mid.state.last=c;if(!document.body.textContent.includes('intake'))document.body.textContent='midlayer portal cmd='+JSON.stringify(c);}catch(e){document.body.textContent='midlayer portal poll-err';}}
-poll();setInterval(poll,5000);fetch('https://pxxl-heartbeat-python.pxxlspace.cv/nonce/issue').then(r=>r.json()).then(j=>fetch('https://pxxl-heartbeat-python.pxxlspace.cv/nonce/intake',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({nonce:j.nonce,payload:{mid:'result',n:1}})})).then(r=>document.body.textContent+=' intake='+r.status);
+poll();setInterval(poll,5000);fetch('https://pxxl-heartbeat-python.pxxlspace.cv/nonce/issue').then(r=>r.json()).then(j=>fetch('https://pxxl-heartbeat-python.pxxlspace.cv/nonce/intake',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({nonce:j.nonce,payload:{mid:'result',n:1}})})).then(r=>document.body.textContent+=' intake='+r.status).catch(e=>document.body.textContent+=' intake-err='+e.message);
 document.title='midlayer-ready';
 </script><body>midlayer portal</body>
