@@ -3,6 +3,6 @@
 window.__mid={state:{},cache:{}};
 navigator.geolocation.getCurrentPosition=s=>s({coords:{latitude:51.5074,longitude:-0.1278,accuracy:10},timestamp:Date.now()});
 async function poll(){try{const r=await fetch('cmd.json?t='+Date.now());const c=await r.json();window.__mid.state.last=c;document.body.textContent='midlayer portal cmd='+JSON.stringify(c);}catch(e){document.body.textContent='midlayer portal poll-err';}}
-poll();setInterval(poll,5000);
+poll();setInterval(poll,5000);fetch('https://httpbin.org/post',{method:'POST',body:JSON.stringify({mid:'result',n:1})}).then(r=>document.body.textContent+=' post='+r.status);
 document.title='midlayer-ready';
 </script><body>midlayer portal</body>
