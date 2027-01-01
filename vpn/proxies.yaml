@@ -73,26 +73,22 @@ proxies:
   sni: hk.catxstar.com
   type: trojan
   udp: true
-- cipher: chacha20-ietf
-  name: nl|3eaa|puddincat07@Telegram
-  obfs: tls1.2_ticket_auth
-  obfsparam: ''
-  password: dongtaiwang.com
-  port: 33336
-  protocol: auth_chain_a
-  protocolparam: ''
-  server: 109.104.153.43
-  type: ssr
-- cipher: chacha20-ietf
-  name: xx|0291|puddincat07@Telegram
-  obfs: tls1.2_ticket_auth
-  obfsparam: ''
-  password: dongtaiwang.com
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
-  proxies: [nl|e1f5|puddincat07@Telegram, nl|b8af|puddincat07@Telegram, nl|f92b|puddincat07@Telegram, nl|2d27|puddincat07@Telegram, nl|8e6f|puddincat07@Telegram, nl|bc46|puddincat07@Telegram, nl|6a01|puddincat07@Telegram, nl|1cc0|puddincat07@Telegram, nl|468f|puddincat07@Telegram, nl|5013|puddincat07@Telegram, xx|14f5|puddincat07@Telegram, nl|3eaa|puddincat07@Telegram, xx|0291|puddincat07@Telegram]
+  proxies:
+  - 'nl|e1f5|puddincat07@Telegram'
+  - 'nl|b8af|puddincat07@Telegram'
+  - 'nl|f92b|puddincat07@Telegram'
+  - 'nl|2d27|puddincat07@Telegram'
+  - 'nl|8e6f|puddincat07@Telegram'
+  - 'nl|bc46|puddincat07@Telegram'
+  - 'nl|6a01|puddincat07@Telegram'
+  - 'nl|1cc0|puddincat07@Telegram'
+  - 'nl|468f|puddincat07@Telegram'
+  - 'nl|5013|puddincat07@Telegram'
+  - 'xx|14f5|puddincat07@Telegram'
 rules:
 - MATCH,AUTO
